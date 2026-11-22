@@ -1,46 +1,61 @@
 {
-  "run_date": "2026-11-16",
+  "run_date": "2026-11-22",
   "passed": true,
   "counts": {
-    "contracts": 5484292,
-    "amendments": 8516931,
-    "processes": 8721039
+    "contracts": 5494523,
+    "amendments": 8541246,
+    "processes": 8824872
   },
   "checks": [
     {
       "name": "contracts not empty",
       "passed": true,
-      "detail": "5,484,292 rows"
+      "detail": "5,494,523 rows"
     },
     {
       "name": "amendments not empty",
       "passed": true,
-      "detail": "8,516,931 rows"
+      "detail": "8,541,246 rows"
     },
     {
       "name": "processes not empty",
       "passed": true,
-      "detail": "8,721,039 rows"
+      "detail": "8,824,872 rows"
     },
     {
       "name": "contracts row count",
       "passed": true,
-      "detail": "5,484,292 rows (minimum 5,000,000)"
+      "detail": "5,494,523 rows (minimum 5,000,000)"
     },
     {
       "name": "amendments row count",
       "passed": true,
-      "detail": "8,516,931 rows (minimum 7,000,000)"
+      "detail": "8,541,246 rows (minimum 7,000,000)"
     },
     {
       "name": "processes row count",
       "passed": true,
-      "detail": "8,721,039 rows (minimum 1,000,000)"
+      "detail": "8,824,872 rows (minimum 1,000,000)"
+    },
+    {
+      "name": "contracts row count vs previous",
+      "passed": true,
+      "detail": "5,494,523 now vs 5,484,292 last run (minimum 95%)"
+    },
+    {
+      "name": "amendments row count vs previous",
+      "passed": true,
+      "detail": "8,541,246 now vs 8,516,931 last run (minimum 95%)"
+    },
+    {
+      "name": "processes row count vs previous",
+      "passed": true,
+      "detail": "8,824,872 now vs 8,721,039 last run (minimum 95%)"
     },
     {
       "name": "contracts are recent",
       "passed": true,
-      "detail": "latest signing date 2026-11-14 (cutoff 2026-11-02)"
+      "detail": "latest signing date 2026-11-20 (cutoff 2026-11-08)"
     },
     {
       "name": "contracts.id_contrato nulls",
