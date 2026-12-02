@@ -11,11 +11,11 @@ decisions about individual people or suppliers.
 
 ## Data
 
-- Source: SECOP II open data (datos.gov.co), contracts signed 2019-01-01 to 2026-11-13; 4,510,521 closed contracts.
-- Closed contract: planned end date (planned start + planned duration, falling back to the current end date) at least 180 days before 2026-11-16. Only closed contracts are labelled. The current end date is not used because extensions move it, which would drop extended contracts from recent periods.
-- `has_value_addition` (10.5% positive): an explicit 'Adicion en el valor' amendment, or a generic amendment whose text describes a value addition (see [data audit](data-audit.md)).
-- `has_time_extension` (13.6% positive): added days > 0 or an 'Extension' amendment.
-- Temporal split by signing date: train before 2023-11-16 (2,521,447), validation 2023-11-16 to 2024-05-16 (463,849), test 2024-05-16 to 2025-11-16 (1,388,450).
+- Source: SECOP II open data (datos.gov.co), contracts signed 2019-01-01 to 2026-11-27; 4,569,147 closed contracts.
+- Closed contract: planned end date (planned start + planned duration, falling back to the current end date) at least 180 days before 2026-12-02. Only closed contracts are labelled. The current end date is not used because extensions move it, which would drop extended contracts from recent periods.
+- `has_value_addition` (10.6% positive): an explicit 'Adicion en el valor' amendment, or a generic amendment whose text describes a value addition (see [data audit](data-audit.md)).
+- `has_time_extension` (14.2% positive): added days > 0 or an 'Extension' amendment.
+- Temporal split by signing date: train before 2023-12-02 (2,563,021), validation 2023-12-02 to 2024-06-02 (460,862), test 2024-06-02 to 2025-12-02 (1,386,388).
 
 ## Features
 
@@ -35,10 +35,10 @@ Ranking metrics (PR-AUC, ROC-AUC, precision and recall in the top 5%) use raw Li
 
 | Model | PR-AUC | ROC-AUC | Brier | Log loss | Precision @ top 5% | Recall @ top 5% |
 |---|---:|---:|---:|---:|---:|---:|
-| Base rate | 0.083 | 0.500 | 0.0773 | 0.2929 | 0.085 | 0.051 |
-| Buyer history rate | 0.190 | 0.698 | 0.0745 | 0.2733 | 0.289 | 0.174 |
-| Logistic regression | 0.222 | 0.726 | 0.0711 | 0.2598 | 0.308 | 0.186 |
-| LightGBM (calibrated) | 0.261 | 0.765 | 0.0689 | 0.2508 | 0.372 | 0.224 |
+| Base rate | 0.081 | 0.500 | 0.0761 | 0.2894 | 0.081 | 0.050 |
+| Buyer history rate | 0.188 | 0.699 | 0.0734 | 0.2699 | 0.283 | 0.174 |
+| Logistic regression | 0.221 | 0.729 | 0.0699 | 0.2558 | 0.305 | 0.188 |
+| LightGBM (calibrated) | 0.266 | 0.770 | 0.0675 | 0.2460 | 0.377 | 0.232 |
 
 ![Precision-recall](figures/has_value_addition-pr-curves.png)
 ![Calibration](figures/has_value_addition-calibration.png)
@@ -46,12 +46,14 @@ Ranking metrics (PR-AUC, ROC-AUC, precision and recall in the top 5%) use raw Li
 
 ### `has_time_extension`
 
+The production model was kept from `2026-11-16` (trained on contracts signed before 2023-11-16): the monthly retrain did not beat it for this target. Its scores below are on this test split; the baselines are fitted on this split's training rows.
+
 | Model | PR-AUC | ROC-AUC | Brier | Log loss | Precision @ top 5% | Recall @ top 5% |
 |---|---:|---:|---:|---:|---:|---:|
-| Base rate | 0.161 | 0.500 | 0.1375 | 0.4524 | 0.163 | 0.051 |
-| Buyer history rate | 0.323 | 0.680 | 0.1291 | 0.4487 | 0.512 | 0.159 |
-| Logistic regression | 0.332 | 0.682 | 0.1288 | 0.4258 | 0.502 | 0.156 |
-| LightGBM (calibrated) | 0.366 | 0.741 | 0.1222 | 0.4045 | 0.486 | 0.151 |
+| Base rate | 0.161 | 0.500 | 0.1378 | 0.4532 | 0.163 | 0.051 |
+| Buyer history rate | 0.325 | 0.680 | 0.1292 | 0.4494 | 0.514 | 0.159 |
+| Logistic regression | 0.337 | 0.686 | 0.1285 | 0.4246 | 0.497 | 0.154 |
+| LightGBM (calibrated) | 0.368 | 0.743 | 0.1222 | 0.4048 | 0.490 | 0.152 |
 
 ![Precision-recall](figures/has_time_extension-pr-curves.png)
 ![Calibration](figures/has_time_extension-calibration.png)
