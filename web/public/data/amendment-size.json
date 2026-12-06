@@ -1,10 +1,10 @@
 {
   "since": "2026-11-14",
-  "n_contracts_observed": 5711363,
-  "n_increased": 31461,
-  "median_increase_pct": 0.2,
+  "n_contracts_observed": 5711972,
+  "n_increased": 51008,
+  "median_increase_pct": 0.186,
   "p75_increase_pct": 0.3333,
-  "p90_increase_pct": 0.4933,
-  "share_over_30pct": 0.325,
+  "p90_increase_pct": 0.5,
+  "share_over_30pct": 0.2971,
   "reason": null
 }
