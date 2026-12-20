@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-20",
   "status": "watch",
   "windows": {
     "reference": [
@@ -7,136 +7,136 @@
       "2023-11-16"
     ],
     "current": [
-      "2026-09-07",
-      "2026-12-06"
+      "2026-09-21",
+      "2026-12-20"
     ]
   },
   "n_reference": 200000,
-  "n_current": 221379,
+  "n_current": 201769,
   "feature_drift": [
     {
       "feature": "planned_duration_days",
       "label": "Planned duration",
-      "psi": 1.8292,
+      "psi": 1.8398,
       "expected": false,
       "shifted": true
     },
     {
       "feature": "supplier_prior_value_addition_rate",
       "label": "Supplier's past value-addition rate",
-      "psi": 0.5477,
-      "expected": false,
-      "shifted": true
-    },
-    {
-      "feature": "log_tender_budget",
-      "label": "Tender budget",
-      "psi": 0.302,
-      "expected": false,
-      "shifted": true
-    },
-    {
-      "feature": "buyer_department",
-      "label": "Buyer's department",
-      "psi": 0.2999,
+      "psi": 0.5469,
       "expected": false,
       "shifted": true
     },
     {
       "feature": "buyer_prior_extension_rate",
       "label": "Buyer's past extension rate",
-      "psi": 0.2752,
+      "psi": 0.3,
       "expected": false,
       "shifted": true
     },
     {
-      "feature": "buyer_prior_value_addition_rate",
-      "label": "Buyer's past value-addition rate",
-      "psi": 0.2595,
+      "feature": "log_tender_budget",
+      "label": "Tender budget",
+      "psi": 0.2935,
+      "expected": false,
+      "shifted": true
+    },
+    {
+      "feature": "buyer_department",
+      "label": "Buyer's department",
+      "psi": 0.2765,
       "expected": false,
       "shifted": true
     },
     {
       "feature": "days_signing_to_start",
       "label": "Days from signing to planned start",
-      "psi": 0.2591,
+      "psi": 0.2593,
       "expected": false,
       "shifted": true
     },
     {
-      "feature": "buyer_sector",
-      "label": "Buyer's sector",
-      "psi": 0.2218,
+      "feature": "buyer_prior_value_addition_rate",
+      "label": "Buyer's past value-addition rate",
+      "psi": 0.2357,
       "expected": false,
       "shifted": true
     },
     {
       "feature": "supplier_prior_extension_rate",
       "label": "Supplier's past extension rate",
-      "psi": 0.213,
+      "psi": 0.2162,
+      "expected": false,
+      "shifted": true
+    },
+    {
+      "feature": "buyer_sector",
+      "label": "Buyer's sector",
+      "psi": 0.202,
       "expected": false,
       "shifted": true
     },
     {
       "feature": "buyer_order",
       "label": "Buyer's government level",
-      "psi": 0.1187,
-      "expected": false,
-      "shifted": false
-    },
-    {
-      "feature": "days_publication_to_signing",
-      "label": "Days from tender publication to signing",
-      "psi": 0.0269,
-      "expected": false,
-      "shifted": false
-    },
-    {
-      "feature": "category_segment",
-      "label": "Product/service category",
-      "psi": 0.0201,
-      "expected": false,
-      "shifted": false
-    },
-    {
-      "feature": "contract_type",
-      "label": "Contract type",
-      "psi": 0.0105,
+      "psi": 0.1035,
       "expected": false,
       "shifted": false
     },
     {
       "feature": "procurement_method",
       "label": "Procurement method",
-      "psi": 0.0044,
+      "psi": 0.0363,
+      "expected": false,
+      "shifted": false
+    },
+    {
+      "feature": "category_segment",
+      "label": "Product/service category",
+      "psi": 0.0283,
+      "expected": false,
+      "shifted": false
+    },
+    {
+      "feature": "contract_type",
+      "label": "Contract type",
+      "psi": 0.0249,
+      "expected": false,
+      "shifted": false
+    },
+    {
+      "feature": "days_publication_to_signing",
+      "label": "Days from tender publication to signing",
+      "psi": 0.0182,
       "expected": false,
       "shifted": false
     },
     {
       "feature": "buyer_branch",
       "label": "Buyer's branch of government",
-      "psi": 0.0029,
-      "expected": false,
-      "shifted": false
-    },
-    {
-      "feature": "buyer_centralized",
-      "label": "Buyer is centralized",
-      "psi": 0.0003,
+      "psi": 0.0032,
       "expected": false,
       "shifted": false
     },
     {
       "feature": "log_award_value",
       "label": "Awarded value",
-      "psi": 0.0001,
+      "psi": 0.0027,
       "expected": false,
       "shifted": false
     },
     {
       "feature": "award_to_budget_ratio",
       "label": "Awarded value vs. budget",
-      "psi": 0.0001,
+      "psi": 0.0021,
+      "expected": false,
+      "shifted": false
+    },
+    {
+      "feature": "buyer_centralized",
+      "label": "Buyer is centralized",
+      "psi": 0.0011,
       "expected": false,
       "shifted": false
     },
@@ -220,28 +220,28 @@
     {
       "feature": "signing_month",
       "label": "Signing month",
-      "psi": 6.611,
+      "psi": 6.5838,
       "expected": true,
       "shifted": false
     },
     {
       "feature": "days_end_to_next_election",
       "label": "Days from planned end to the next election",
-      "psi": 3.355,
+      "psi": 3.0958,
       "expected": true,
       "shifted": false
     },
     {
       "feature": "buyer_prior_n",
       "label": "Buyer's number of past contracts",
-      "psi": 1.2736,
+      "psi": 1.1955,
       "expected": true,
       "shifted": false
     },
     {
       "feature": "supplier_prior_n",
       "label": "Supplier's number of past contracts",
-      "psi": 0.7871,
+      "psi": 0.8083,
       "expected": true,
       "shifted": false
     },
@@ -268,18 +268,18 @@
     }
   ],
   "score_shift": {
-    "reference_mean": 0.1029,
-    "current_mean": 0.0383,
+    "reference_mean": 0.1028,
+    "current_mean": 0.0384,
     "reference_p90": 0.3097,
     "current_p90": 0.082
   },
   "realized": {
-    "pr_auc": 0.3101,
-    "roc_auc": 0.7844,
-    "n": 198259,
+    "pr_auc": 0.2956,
+    "roc_auc": 0.7672,
+    "n": 220978,
     "test_pr_auc": 0.261156224227026,
     "test_roc_auc": 0.7649268717417447,
-    "positive_rate": 0.1147,
+    "positive_rate": 0.1123,
     "reason": null
   }
 }

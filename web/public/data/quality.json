@@ -1,61 +1,61 @@
 {
-  "run_date": "2026-12-06",
+  "run_date": "2026-12-20",
   "passed": true,
   "counts": {
-    "contracts": 5522903,
-    "amendments": 8639372,
-    "processes": 8896833
+    "contracts": 5542895,
+    "amendments": 8726608,
+    "processes": 8945770
   },
   "checks": [
     {
       "name": "contracts not empty",
       "passed": true,
-      "detail": "5,522,903 rows"
+      "detail": "5,542,895 rows"
     },
     {
       "name": "amendments not empty",
       "passed": true,
-      "detail": "8,639,372 rows"
+      "detail": "8,726,608 rows"
     },
     {
       "name": "processes not empty",
       "passed": true,
-      "detail": "8,896,833 rows"
+      "detail": "8,945,770 rows"
     },
     {
       "name": "contracts row count",
       "passed": true,
-      "detail": "5,522,903 rows (minimum 5,000,000)"
+      "detail": "5,542,895 rows (minimum 5,000,000)"
     },
     {
       "name": "amendments row count",
       "passed": true,
-      "detail": "8,639,372 rows (minimum 7,000,000)"
+      "detail": "8,726,608 rows (minimum 7,000,000)"
     },
     {
       "name": "processes row count",
       "passed": true,
-      "detail": "8,896,833 rows (minimum 1,000,000)"
+      "detail": "8,945,770 rows (minimum 1,000,000)"
     },
     {
       "name": "contracts row count vs previous",
       "passed": true,
-      "detail": "5,522,903 now vs 5,508,419 last run (minimum 95%)"
+      "detail": "5,542,895 now vs 5,522,903 last run (minimum 95%)"
     },
     {
       "name": "amendments row count vs previous",
       "passed": true,
-      "detail": "8,639,372 now vs 8,593,388 last run (minimum 95%)"
+      "detail": "8,726,608 now vs 8,639,372 last run (minimum 95%)"
     },
     {
       "name": "processes row count vs previous",
       "passed": true,
-      "detail": "8,896,833 now vs 8,874,864 last run (minimum 95%)"
+      "detail": "8,945,770 now vs 8,896,833 last run (minimum 95%)"
     },
     {
       "name": "contracts are recent",
       "passed": true,
-      "detail": "latest signing date 2026-12-03 (cutoff 2026-11-22)"
+      "detail": "latest signing date 2026-12-18 (cutoff 2026-12-06)"
     },
     {
       "name": "contracts.id_contrato nulls",
